@@ -1,0 +1,22 @@
+# Local-only planning notes, never commit
+/_LOCAL_DO_NOT_COMMIT/
+
+# Secrets / env
+.env
+.env.*
+config.json
+
+# Exported n8n workflow credentials (never commit real credentials)
+credentials.json
+*.credentials.json
+
+# Common build / dependency artefacts (fill in as the stack is chosen)
+__pycache__/
+*.pyc
+node_modules/
+dist/
+.venv/
+
+# OS noise
+.DS_Store
+Thumbs.db
